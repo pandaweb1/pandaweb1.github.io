@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Dependencia de Becas - Simulación</title>
+  <style>
+    :root{
+      --vino: #6a0f1a; /* color vino */
+      --bg: #f6f6f6;
+      --card: #ffffff;
+      --accent: #c33a4b;
+      --text: #222;
+      font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:var(--text)}
+    header{background:linear-gradient(0deg, rgba(0,0,0,0.06), rgba(0,0,0,0.02)), var(--vino); color:#fff; padding:18px 24px;}
+    .container{max-width:1100px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:16px}
+    .brand{display:flex;align-items:center;gap:12px}
+    .logo img{width:48px;height:48px;border-radius:8px;object-fit:cover}
+    .title{font-size:18px;font-weight:700;letter-spacing:0.2px}
+    nav{display:flex;gap:14px;align-items:center}
+    nav a{color:#fff;text-decoration:none;padding:8px 12px;border-radius:8px;font-weight:600;opacity:0.95}
+    nav a:hover{background:rgba(255,255,255,0.08)}
+    .download{background:rgba(255,255,255,0.12);border:1px solid rgba(255,255,255,0.12)}
+    .hero{max-width:1100px;margin:28px auto;padding:22px}
+    .card{background:var(--card);padding:24px;border-radius:12px;box-shadow:0 6px 18px rgba(20,20,20,0.06)}
+    .row{display:flex;gap:20px;flex-wrap:wrap}
+    .left{flex:1 1 320px}
+    .right{width:320px}
+    .h1{font-size:22px;margin:0 0 8px}
+    .lead{color:#555;margin:0 0 18px}
+    .btn{display:inline-block;padding:12px 18px;border-radius:10px;border:none;text-decoration:none;font-weight:700;cursor:pointer}
+    .btn-login{background:var(--accent);color:#fff}
+    .info-list{display:flex;flex-direction:column;gap:10px}
+    .info-item{background:#fafafa;border-radius:8px;padding:12px;border:1px solid #eee}
+    footer{max-width:1100px;margin:18px auto;padding:14px;color:#666;font-size:14px}
+    @media(max-width:720px){
+      .container{flex-direction:column;align-items:flex-start}
+      nav{width:100%;overflow:auto}
+      .right{width:100%}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <div class="brand">
+        <div class="logo">
+          <img src="https://www.gob.mx/cms/uploads/structure/main_image/5665/Logo_Becas_1.jpg" alt="Logo Becas" />
+        </div>
+        <div>
+          <div class="title">Dirección General de Becas - Simulación</div>
+          <div style="font-size:12px;opacity:0.9">Atención, información y trámites de apoyos estudiantiles</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#tramites">Trámites</a>
+        <a href="#informacion">Información</a>
+        <a href="#contacto">Contacto</a>
+        <a class="download" href="Plataforma SUBES.exe">Descarga aplicación</a>
+        <a class="btn btn-login" href="#login">Iniciar sesión</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="hero">
+    <div class="card row">
+      <section class="left">
+        <h2 class="h1">Bienvenido a la Dependencia de Becas</h2>
+        <p class="lead">En este entorno simulado puedes revisar trámites, descargar la aplicación oficial y acceder a tu cuenta para gestionar apoyos. Usa el botón de "Iniciar sesión" en el encabezado para acceder.</p>
+
+        <div class="info-list">
+          <div class="info-item"><strong>Trámites disponibles:</strong> Solicitud de beca, renovación y seguimiento de pagos.</div>
+          <div class="info-item"><strong>Información:</strong> Requisitos, montos y fechas límite.</div>
+          <div class="info-item"><strong>Descarga aplicación:</strong> Obtén la app para Android/iOS y gestiona tus documentos desde el celular.</div>
+          <div class="info-item"><strong>Contacto:</strong> Correo de atención y horarios de servicio.</div>
+        </div>
+      </section>
+
+      <aside class="right">
+        <div style="display:flex;flex-direction:column;gap:12px">
+          <div style="background:#fff;padding:16px;border-radius:10px;border:1px solid #eee">
+            <h3 style="margin:0 0 8px">Acceso rápido</h3>
+            <p style="margin:0 0 12px;color:#666">Inicia sesión para ver tu expediente y estado de beca.</p>
+            <a class="btn btn-login" href="#login" style="width:100%;text-align:center">Iniciar sesión</a>
+          </div>
+
+          <div style="background:#fff;padding:12px;border-radius:10px;border:1px solid #eee">
+            <h4 style="margin:0 0 8px">Descargar app</h4>
+            <p style="margin:0 0 10px;color:#666">Haz clic para descargar la aplicación móvil.</p>
+            <a class="btn" href="Plataforma SUBES.exe" style="border:1px solid #ddd;width:100%;text-align:center">Descarga aplicación</a>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container" style="justify-content:space-between;align-items:center">
+      <div>© 2025 Dirección General de Becas - Simulación</div>
+      <div>Proyecto de demostración</div>
+    </div>
+  </footer>
+</body>
+</html>
